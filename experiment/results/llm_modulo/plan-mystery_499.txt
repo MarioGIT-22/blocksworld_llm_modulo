@@ -1,0 +1,6 @@
+(feast d a)
+(succumb d)
+(feast a e)
+(succumb a)
+(attack d)
+(overcome d e)

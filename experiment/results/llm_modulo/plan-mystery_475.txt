@@ -1,0 +1,8 @@
+(attack d)
+(overcome d a)
+(attack c)
+(overcome c d)
+(feast e b)
+(overcome e c)
+(attack b)
+(overcome b e)
